@@ -1,4 +1,4 @@
-#Introduction and Overview
+# Introduction and Overview
 This curated list of agricultural robots includes manufacturers, start-ups, implement providers and automation technologies for agriculture. The list is structured into four parts:
 - **sources** of information [(section 1)](https://github.com/daviderizzo-phd/agricultural-robot-list/wiki/1.-Sources-of-information)
 - existing and upcoming **robots** [(section 2)](https://github.com/daviderizzo-phd/agricultural-robot-list/wiki/2.-Agricultural-Robots)
