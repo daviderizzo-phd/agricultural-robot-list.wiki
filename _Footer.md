@@ -1,1 +1,1 @@
-The content of the wiki pages is available under the same [Creative Commons License CC-BY 4.0](https://github.com/daviderizzo-phd/agricultural-robot-list/blob/main/LICENSE.md) of the main repository
+The content of the wiki pages is available under the same [Creative Commons License CC-BY 4.0](https://github.com/daviderizzo-phd/agricultural-robot-list/blob/main/LICENSE.md) of the **agricultural robot list** [repository](https://github.com/daviderizzo-phd/agricultural-robot-list)
